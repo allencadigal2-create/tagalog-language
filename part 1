@@ -1,0 +1,32 @@
+Student-Learning-App/
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+├── assets/
+│   ├── images/
+│   └── icons/
+│
+├── src/
+│   ├── screens/
+│   │   ├── home_screen.dart
+│   │   ├── lesson_screen.dart
+│   │   ├── quiz_screen.dart
+│   │   └── profile_screen.dart
+│   │
+│   ├── models/
+│   │   ├── student.dart
+│   │   ├── lesson.dart
+│   │   └── quiz.dart
+│   │
+│   ├── services/
+│   │   └── database_service.dart
+│   │
+│   └── main.dart
+│
+├── docs/
+│   └── project-documentation.md
+│
+└── tests/
+    └── app_test.dart
